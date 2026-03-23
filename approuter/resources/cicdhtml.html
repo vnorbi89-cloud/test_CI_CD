@@ -1,14 +1,19 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Popup Example</title>
+    <title>Show Image Example</title>
     <script>
         function showMessage() {
-            alert("Good job!");
+            document.getElementById("imageContainer").innerHTML = 
+                '<img src="https://blog.nwf.org/wp-content/blogs.dir/11/files/2015/12/white-collar_Pat-Roque-1024x731.jpg" width="400">';
         }
     </script>
 </head>
 <body>
+
     <button onclick="showMessage()">Click me</button>
+
+    <div id="imageContainer" style="margin-top:20px;"></div>
+
 </body>
 </html>
