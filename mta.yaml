@@ -1,3 +1,24 @@
-_schema-version: "3.2"
-ID: test_CI_CD
-version: 0.0.1
+_schema-version: 3.3.0
+ID: cicdapp
+version: 1.0.0
+description: "CI CD app"
+
+modules:
+  - name: cicdrouter
+    path: approuter
+    type: approuter.nodejs
+    parameters:
+        memory: 256M
+        routes:
+        - route: cicdrouter.cfapps.us10-001.hana.ondemand.com
+
+  - name: cicdapp
+    path: app
+    type: html5
+    parameters:
+      memory: 256M
+      routes:
+      - route: cicdapp.cfapps.us10-001.hana.ondemand.com
+      buildpacks:
+        - nodejs_buildpack
+      supported-platforms: []

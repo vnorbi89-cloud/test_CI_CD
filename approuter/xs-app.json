@@ -1,0 +1,11 @@
+{
+  "welcomeFile": "/cicdhtml.html",
+  "authenticationMethod": "none",
+  "routes": [
+    {
+        "source": "^/(.*)$",
+        "localDir": "resources",
+        "authenticationType": "none"
+    }
+  ]
+}
